@@ -1,0 +1,151 @@
+Starting Node Debug
+CWD: C:\Users\manib\NXTwave\Buildathon projects
+Checking Vercel version...
+Vercel Version: 48.12.1
+Checking Login...
+Whoami: manibhushanam4k-5537
+Attempting Deployment...
+Error deploying: Command failed: vercel --prod --yes
+Vercel CLI 48.12.1
+Retrieving project…
+Deploying mani-s-projects-a0be41de/abc
+Uploading [--------------------] (0.0B/487.3KB)
+Uploading [=====---------------] (134.5KB/487.3KB)
+Uploading [==========----------] (246.5KB/487.3KB)
+Uploading [===============-----] (366.9KB/487.3KB)
+Uploading [====================] (487.3KB/487.3KB)
+Inspect: https://vercel.com/mani-s-projects-a0be41de/abc/8rKk4gYTjjgRuniALipa2tSNSqFp [5s]
+Production: https://abc-q92t8anj6-mani-s-projects-a0be41de.vercel.app [5s]
+Queued...
+Queued...
+Building: Running build in Washington, D.C., USA (East) – iad1
+Building: Build machine configuration: 2 cores, 8 GB
+Building: Retrieving list of deployment files...
+Building: Downloading 79 deployment files...
+Building: Restored build cache from previous deployment (AH6sDFjrjeXo1VMK5tMG5wyQXtqB)
+Building: Running "vercel build"
+Building: Vercel CLI 48.12.0
+Building: Installing dependencies...
+Building: npm warn deprecated node-domexception@1.0.0: Use your platform's native DOMException instead
+Building: added 24 packages in 2s
+Building: 156 packages are looking for funding
+Building: run `npm fund` for details
+Building: Detected Next.js version: 14.1.0
+Building: Running "npm run build"
+Building: > dastavej-mitra@0.1.0 build
+Building: > next build
+Building: ▲ Next.js 14.1.0
+Building: Creating an optimized production build ...
+Building: ✓ Compiled successfully
+Building: Linting and checking validity of types ...
+2025-12-03T20:30:23.760Z  Running build in Washington, D.C., USA (East) – iad1
+2025-12-03T20:30:23.760Z  Build machine configuration: 2 cores, 8 GB
+2025-12-03T20:30:23.890Z  Retrieving list of deployment files...
+2025-12-03T20:30:24.386Z  Downloading 79 deployment files...
+2025-12-03T20:30:25.842Z  Restored build cache from previous deployment (AH6sDFjrjeXo1VMK5tMG5wyQXtqB)
+2025-12-03T20:30:26.393Z  Running "vercel build"
+2025-12-03T20:30:27.275Z  Vercel CLI 48.12.0
+2025-12-03T20:30:27.647Z  Installing dependencies...
+2025-12-03T20:30:29.134Z  npm warn deprecated node-domexception@1.0.0: Use your platform's native DOMException instead
+2025-12-03T20:30:29.693Z  
+2025-12-03T20:30:29.693Z  added 24 packages in 2s
+2025-12-03T20:30:29.694Z  
+2025-12-03T20:30:29.694Z  156 packages are looking for funding
+2025-12-03T20:30:29.694Z  run `npm fund` for details
+2025-12-03T20:30:29.728Z  Detected Next.js version: 14.1.0
+2025-12-03T20:30:29.732Z  Running "npm run build"
+2025-12-03T20:30:29.849Z  
+2025-12-03T20:30:29.849Z  > dastavej-mitra@0.1.0 build
+2025-12-03T20:30:29.850Z  > next build
+2025-12-03T20:30:29.850Z  
+2025-12-03T20:30:30.538Z  ▲ Next.js 14.1.0
+2025-12-03T20:30:30.539Z  
+2025-12-03T20:30:30.556Z  Creating an optimized production build ...
+2025-12-03T20:30:51.088Z  ✓ Compiled successfully
+2025-12-03T20:30:51.089Z  Linting and checking validity of types ...
+2025-12-03T20:30:55.478Z  Failed to compile.
+2025-12-03T20:30:55.479Z  
+2025-12-03T20:30:55.480Z  ./lib/llm.ts:35:50
+2025-12-03T20:30:55.480Z  Type error: Object literal may only specify known properties, and 'text' does not exist in type '(string | Part)[] | GenerateContentRequest'.
+2025-12-03T20:30:55.480Z  
+2025-12-03T20:30:55.480Z  33 |       .map((m) => `${m.role.toUpperCase()}: ${m.content}`)
+2025-12-03T20:30:55.480Z  34 |       .join("\n\n");
+2025-12-03T20:30:55.480Z  > 35 |     const result = await model.generateContent({ text: prompt });
+2025-12-03T20:30:55.480Z  |                                                  ^
+2025-12-03T20:30:55.481Z  36 |     const r = await result.response;
+2025-12-03T20:30:55.481Z  37 |     const txt = r.text();
+2025-12-03T20:30:55.481Z  38 |     return { text: txt };
+2025-12-03T20:30:55.598Z  Error: Command "npm run build" exited with 1
+
+Stdout: https://abc-q92t8anj6-mani-s-projects-a0be41de.vercel.app
+Stderr: Vercel CLI 48.12.1
+Retrieving project…
+Deploying mani-s-projects-a0be41de/abc
+Uploading [--------------------] (0.0B/487.3KB)
+Uploading [=====---------------] (134.5KB/487.3KB)
+Uploading [==========----------] (246.5KB/487.3KB)
+Uploading [===============-----] (366.9KB/487.3KB)
+Uploading [====================] (487.3KB/487.3KB)
+Inspect: https://vercel.com/mani-s-projects-a0be41de/abc/8rKk4gYTjjgRuniALipa2tSNSqFp [5s]
+Production: https://abc-q92t8anj6-mani-s-projects-a0be41de.vercel.app [5s]
+Queued...
+Queued...
+Building: Running build in Washington, D.C., USA (East) – iad1
+Building: Build machine configuration: 2 cores, 8 GB
+Building: Retrieving list of deployment files...
+Building: Downloading 79 deployment files...
+Building: Restored build cache from previous deployment (AH6sDFjrjeXo1VMK5tMG5wyQXtqB)
+Building: Running "vercel build"
+Building: Vercel CLI 48.12.0
+Building: Installing dependencies...
+Building: npm warn deprecated node-domexception@1.0.0: Use your platform's native DOMException instead
+Building: added 24 packages in 2s
+Building: 156 packages are looking for funding
+Building: run `npm fund` for details
+Building: Detected Next.js version: 14.1.0
+Building: Running "npm run build"
+Building: > dastavej-mitra@0.1.0 build
+Building: > next build
+Building: ▲ Next.js 14.1.0
+Building: Creating an optimized production build ...
+Building: ✓ Compiled successfully
+Building: Linting and checking validity of types ...
+2025-12-03T20:30:23.760Z  Running build in Washington, D.C., USA (East) – iad1
+2025-12-03T20:30:23.760Z  Build machine configuration: 2 cores, 8 GB
+2025-12-03T20:30:23.890Z  Retrieving list of deployment files...
+2025-12-03T20:30:24.386Z  Downloading 79 deployment files...
+2025-12-03T20:30:25.842Z  Restored build cache from previous deployment (AH6sDFjrjeXo1VMK5tMG5wyQXtqB)
+2025-12-03T20:30:26.393Z  Running "vercel build"
+2025-12-03T20:30:27.275Z  Vercel CLI 48.12.0
+2025-12-03T20:30:27.647Z  Installing dependencies...
+2025-12-03T20:30:29.134Z  npm warn deprecated node-domexception@1.0.0: Use your platform's native DOMException instead
+2025-12-03T20:30:29.693Z  
+2025-12-03T20:30:29.693Z  added 24 packages in 2s
+2025-12-03T20:30:29.694Z  
+2025-12-03T20:30:29.694Z  156 packages are looking for funding
+2025-12-03T20:30:29.694Z  run `npm fund` for details
+2025-12-03T20:30:29.728Z  Detected Next.js version: 14.1.0
+2025-12-03T20:30:29.732Z  Running "npm run build"
+2025-12-03T20:30:29.849Z  
+2025-12-03T20:30:29.849Z  > dastavej-mitra@0.1.0 build
+2025-12-03T20:30:29.850Z  > next build
+2025-12-03T20:30:29.850Z  
+2025-12-03T20:30:30.538Z  ▲ Next.js 14.1.0
+2025-12-03T20:30:30.539Z  
+2025-12-03T20:30:30.556Z  Creating an optimized production build ...
+2025-12-03T20:30:51.088Z  ✓ Compiled successfully
+2025-12-03T20:30:51.089Z  Linting and checking validity of types ...
+2025-12-03T20:30:55.478Z  Failed to compile.
+2025-12-03T20:30:55.479Z  
+2025-12-03T20:30:55.480Z  ./lib/llm.ts:35:50
+2025-12-03T20:30:55.480Z  Type error: Object literal may only specify known properties, and 'text' does not exist in type '(string | Part)[] | GenerateContentRequest'.
+2025-12-03T20:30:55.480Z  
+2025-12-03T20:30:55.480Z  33 |       .map((m) => `${m.role.toUpperCase()}: ${m.content}`)
+2025-12-03T20:30:55.480Z  34 |       .join("\n\n");
+2025-12-03T20:30:55.480Z  > 35 |     const result = await model.generateContent({ text: prompt });
+2025-12-03T20:30:55.480Z  |                                                  ^
+2025-12-03T20:30:55.481Z  36 |     const r = await result.response;
+2025-12-03T20:30:55.481Z  37 |     const txt = r.text();
+2025-12-03T20:30:55.481Z  38 |     return { text: txt };
+2025-12-03T20:30:55.598Z  Error: Command "npm run build" exited with 1
+
